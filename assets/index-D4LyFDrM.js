@@ -12283,7 +12283,7 @@ const cy = ({
       t = [{
         title: "Data Science Stage",
         company: "CAAT Assurances ·",
-        period: "2025-present",
+        period: "2026-present",
         details: "Algeria · On-site"
       }, {
         title: "Data Science Stage",
@@ -12308,6 +12308,10 @@ const cy = ({
         title: "ISO/IEC 27001:2022 Lead Auditor",
         organization: "Mastermind",
         year: "2024"
+      }, {
+        title: "Git Foundations",
+        organization: "",
+        year: ""
       }];
     return h.jsxs("section", {
       className: "fade-in space-y-12",
@@ -12396,17 +12400,30 @@ const cy = ({
   },
   py = () => {
     const e = [{
-      title: "Feeling Analizer",
-      description: "AI-powered sentiment analysis tool that uses Natural Language Processing to detect and classify emotional tones in text, identifying sentiments like positive, negative, or neutral.",
-      technologies: ["Python", "NLP", "scikit-learn"],
-      github: "https://github.com/daftercool/feeling-analizer",
-      demo: "https://lovable.dev/projects/aec25892-a779-4a80-9f1e-aea22dc1cee0"
+      title: "flowers_model",
+      description: "Each flower you see, you buy, you gift, or you receive holds a story, a meaning, and a feeling. We built a model trained on human behavior toward receiving flowers and based on relationships.",
+      technologies: ["Private", "Python", "Updated last month"],
+      github: "https://github.com/daftercool/flowers_model"
     }, {
-      title: "Model-D-tection-des-fractures-osseuses.-x-ray-",
-      description: "Deep learning model for automatic detection of bone fractures in X-ray images, designed to assist radiologists with quick and accurate diagnosis.",
-      technologies: ["Python", "TensorFlow", "Computer Vision"],
-      github: "https://github.com/daftercool/model-d-tection-des-fractures-osseuses-xray",
-      
+      title: "GYM-model-predction-chrun-and-scoring-",
+      description: "We trained a model on gym data to predict human behavior, why people leave, and which features have an impact on subscription cancellation.",
+      technologies: ["Private", "Python", "Updated last month"],
+      github: "https://github.com/daftercool/GYM-model-predction-chrun-and-scoring-"
+    }, {
+      title: "visa-predction-model-",
+      description: "For Algerians, this is a web app and a model studying many cases of UK visa applications to predict the outcome of a future visa application.",
+      technologies: ["Private", "HTML", "Updated on May 21"],
+      github: "https://github.com/daftercool/visa-predction-model-"
+    }, {
+      title: "local-embedding-mango.db-to-chroma.db-query",
+      description: "We use a MongoDB database to create a vector database with embedding models and store it in Chroma DB, then provide question answering and vector-based search.",
+      technologies: ["Private", "Python", "Updated on May 21"],
+      github: "https://github.com/daftercool/local-embedding-mango.db-to-chroma.db-query"
+    }, {
+      title: "minimal-data-set-cleaning-format-converter-streamlit-gradio-",
+      description: "Minimal data set cleaning and format conversion application built with Streamlit and Gradio.",
+      technologies: ["Private", "Python", "Updated on Apr 20"],
+      github: "https://github.com/daftercool/minimal-data-set-cleaning-format-converter-streamlit-gradio-"
     },{
       title: "CRUD api created by FASTAPI -",
       description: "an api craeated with FASTAPI to test a database and learn the basics.",
